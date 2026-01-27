@@ -11,7 +11,7 @@ def main():
         log_state()
         # Event queue loop
         for event in pygame.event.get():
-            if event == pygame.QUIT():
+            if event.type == pygame.QUIT:
                 return # close window if user quits
             
         screen.fill("black")
